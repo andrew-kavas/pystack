@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pystack_andrew-kavas"
+version = "0.0.1"
+authors = [
+  { name="Andrew Kavas", email="ask410@gmail.com" },
+]
+description = "Pystack is a small testing library with useful modules and examples"
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+license = "MIT"
+
+[project.urls]
+Homepage = "https://github.com/andrew-kavas/pystack"
+Issues = "https://github.com/andrew-kavas/pystack/issues"
